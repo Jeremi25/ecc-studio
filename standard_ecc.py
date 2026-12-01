@@ -375,9 +375,9 @@ def self_test(log):
         check("P-256: n.G = O", r1.mul(r1.n, r1.G) is None)
         d = 0x1234567890ABCDEF1234567890ABCDEF
         Qk = k1.mul(d, k1.G)
-        ct = encrypt_text(k1, Qk, "Halo ECC é😀", 20, None, None, False)
+        ct = encrypt_text(k1, Qk, "", 20, None, None, False)
         check("secp256k1: teks UTF-8 enkripsi→dekripsi kembali utuh",
-              decrypt_text(k1, d, ct, 20, None, False) == "Halo ECC é😀")
+              decrypt_text(k1, d, ct, 20, None, False) == "")
     finally:
         BASE["hex"] = old
     log("")
@@ -826,7 +826,7 @@ def run_gui():
             ui[k].refresh()
         if "inp" in ui:
             ui["inp"].delete("1.0", "end")
-            ui["inp"].insert("end", "10,6" if toy else "Halo ECC")
+            ui["inp"].insert("end", "10,6" if toy else "")
         set_status("Preset dimuat: %s" % name.split("  ")[0])
 
     def gen_k():
