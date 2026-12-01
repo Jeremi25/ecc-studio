@@ -46,7 +46,7 @@ python standard_ecc.py
 
 ### Mode Teks
 
-Butuh kurva besar (preset kecil tidak muat). Pilih `Custom` dan isi parameter secp256k1, atur Angka ke **Hex**, `K = 20`. Setiap byte menjadi satu baris cipherteks.
+Pilih `Custom` dan isi parameter secp256k1, atur Angka ke **Hex**, `K = 20`. Setiap byte menjadi satu baris cipherteks.
 
 ## Format cipherteks
 
